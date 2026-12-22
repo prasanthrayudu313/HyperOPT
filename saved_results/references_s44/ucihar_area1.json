@@ -1,0 +1,19 @@
+{
+  "dataset": "ucihar",
+  "area_limit_mm2": 1,
+  "D": 1000,
+  "ob": 6,
+  "CB": 3,
+  "db": 2,
+  "QB": 32,
+  "reference_clean_accuracy": 0.9591836734693877,
+  "reference_noisy_mean": 0.945578231292517,
+  "reference_noisy_std": 0.007877656761477055,
+  "reference_noisy_worst": 0.9285714285714286,
+  "mc_trials_executed": 20,
+  "reference_proxy_energy_pJ": 1167.4618752000001,
+  "reference_proxy_area_mm2": 0.48094522643199994,
+  "split_seed": 42,
+  "train_samples": 5882,
+  "validation_samples": 1470
+}

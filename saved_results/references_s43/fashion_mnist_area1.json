@@ -1,0 +1,19 @@
+{
+  "dataset": "fashion_mnist",
+  "area_limit_mm2": 1,
+  "D": 2000,
+  "ob": 6,
+  "CB": 3,
+  "db": 2,
+  "QB": 32,
+  "reference_clean_accuracy": 0.8336666666666667,
+  "reference_noisy_mean": 0.8246375,
+  "reference_noisy_std": 0.007620115694295246,
+  "reference_noisy_worst": 0.8049166666666666,
+  "mc_trials_executed": 20,
+  "reference_proxy_energy_pJ": 3435.4909439999997,
+  "reference_proxy_area_mm2": 0.960781652864,
+  "split_seed": 42,
+  "train_samples": 48000,
+  "validation_samples": 12000
+}

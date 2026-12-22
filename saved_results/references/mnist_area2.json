@@ -1,0 +1,19 @@
+{
+  "dataset": "mnist",
+  "area_limit_mm2": 2,
+  "D": 3000,
+  "ob": 7,
+  "CB": 3,
+  "db": 2,
+  "QB": 32,
+  "reference_clean_accuracy": 0.9100833333333334,
+  "reference_noisy_mean": 0.9035833333333334,
+  "reference_noisy_std": 0.0022513884604838897,
+  "reference_noisy_worst": 0.8986666666666666,
+  "mc_trials_executed": 20,
+  "reference_proxy_energy_pJ": 6097.54464,
+  "reference_proxy_area_mm2": 1.5298505192960001,
+  "split_seed": 42,
+  "train_samples": 48000,
+  "validation_samples": 12000
+}

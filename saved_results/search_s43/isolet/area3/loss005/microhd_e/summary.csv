@@ -1,0 +1,2 @@
+dataset,area_limit_mm2,allowed_degradation,method,status,evaluations,search_runtime_s,D,ob,CB,db,QB,E_proxy_pJ,A_guarded_mm2,memory_bits,clean_accuracy,worst_noisy_accuracy,noisy_constraint_met,area_constraint_met,all_constraints_met
+isolet,3,0.005,microhd_e,FEASIBLE_WINNER,10,33.46094270411413,4000,5,3,2,32,13959.996672000001,1.8506045057279998,79288000.0,0.9350961538461539,0.9310897435897436,True,True,True

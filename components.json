@@ -1,0 +1,1014 @@
+[
+ {
+  "ob": 1,
+  "db": 1,
+  "cb": 3,
+  "rows": 128,
+  "cols": 128,
+  "energy_J": {
+   "adc": 5.357568e-13,
+   "row_drivers": 1.9120128e-12,
+   "column_drivers": 3.4258944000000005e-22,
+   "cim_unit": 3.9075840000000003e-13
+  },
+  "area_m2": {
+   "adc": 3.26319e-09,
+   "row_drivers": 5.040149999999999e-10,
+   "column_drivers": 4.41013e-10,
+   "cim_unit": 6.7108864e-10
+  },
+  "total_energy_J": 2.8385280003425894e-12,
+  "total_area_m2": 4.8793066400000005e-09,
+  "cycles": 1.0,
+  "cycle_s": 1e-07
+ },
+ {
+  "ob": 1,
+  "db": 2,
+  "cb": 3,
+  "rows": 128,
+  "cols": 128,
+  "energy_J": {
+   "adc": 5.357568e-13,
+   "row_drivers": 2.7328512e-12,
+   "column_drivers": 3.4308096000000003e-22,
+   "cim_unit": 1.1698176e-12
+  },
+  "area_m2": {
+   "adc": 3.26319e-09,
+   "row_drivers": 5.040149999999999e-10,
+   "column_drivers": 4.41013e-10,
+   "cim_unit": 6.7108864e-10
+  },
+  "total_energy_J": 4.438425600343082e-12,
+  "total_area_m2": 4.8793066400000005e-09,
+  "cycles": 1.0,
+  "cycle_s": 1e-07
+ },
+ {
+  "ob": 1,
+  "db": 4,
+  "cb": 3,
+  "rows": 128,
+  "cols": 128,
+  "energy_J": {
+   "adc": 5.347737600000001e-13,
+   "row_drivers": 8.0019456e-12,
+   "column_drivers": 3.4209792e-22,
+   "cim_unit": 6.1734912e-12
+  },
+  "area_m2": {
+   "adc": 3.26319e-09,
+   "row_drivers": 5.040149999999999e-10,
+   "column_drivers": 4.41013e-10,
+   "cim_unit": 6.7108864e-10
+  },
+  "total_energy_J": 1.4710210560342098e-11,
+  "total_area_m2": 4.8793066400000005e-09,
+  "cycles": 1.0,
+  "cycle_s": 1e-07
+ },
+ {
+  "ob": 1,
+  "db": 8,
+  "cb": 3,
+  "rows": 128,
+  "cols": 128,
+  "energy_J": {
+   "adc": 5.347737600000001e-13,
+   "row_drivers": 1.1245977599999998e-10,
+   "column_drivers": 3.42884352e-22,
+   "cim_unit": 1.04988672e-10
+  },
+  "area_m2": {
+   "adc": 3.26319e-09,
+   "row_drivers": 5.040149999999999e-10,
+   "column_drivers": 4.41013e-10,
+   "cim_unit": 6.7108864e-10
+  },
+  "total_energy_J": 2.179832217603429e-10,
+  "total_area_m2": 4.8793066400000005e-09,
+  "cycles": 1.0,
+  "cycle_s": 1e-07
+ },
+ {
+  "ob": 2,
+  "db": 1,
+  "cb": 3,
+  "rows": 128,
+  "cols": 128,
+  "energy_J": {
+   "adc": 1.5433728e-12,
+   "row_drivers": 1.916928e-12,
+   "column_drivers": 3.4308096000000003e-22,
+   "cim_unit": 3.9124992e-13
+  },
+  "area_m2": {
+   "adc": 9.789549999999999e-09,
+   "row_drivers": 5.040149999999999e-10,
+   "column_drivers": 4.41013e-10,
+   "cim_unit": 6.7108864e-10
+  },
+  "total_energy_J": 3.851550720343081e-12,
+  "total_area_m2": 1.1405666639999999e-08,
+  "cycles": 1.0,
+  "cycle_s": 1e-07
+ },
+ {
+  "ob": 2,
+  "db": 2,
+  "cb": 3,
+  "rows": 128,
+  "cols": 128,
+  "energy_J": {
+   "adc": 1.5433728e-12,
+   "row_drivers": 2.7328512e-12,
+   "column_drivers": 3.4209792e-22,
+   "cim_unit": 1.17178368e-12
+  },
+  "area_m2": {
+   "adc": 9.789549999999999e-09,
+   "row_drivers": 5.040149999999999e-10,
+   "column_drivers": 4.41013e-10,
+   "cim_unit": 6.7108864e-10
+  },
+  "total_energy_J": 5.448007680342098e-12,
+  "total_area_m2": 1.1405666639999999e-08,
+  "cycles": 1.0,
+  "cycle_s": 1e-07
+ },
+ {
+  "ob": 2,
+  "db": 4,
+  "cb": 3,
+  "rows": 128,
+  "cols": 128,
+  "energy_J": {
+   "adc": 1.5414067199999999e-12,
+   "row_drivers": 7.9822848e-12,
+   "column_drivers": 3.42884352e-22,
+   "cim_unit": 6.1734912e-12
+  },
+  "area_m2": {
+   "adc": 9.789549999999999e-09,
+   "row_drivers": 5.040149999999999e-10,
+   "column_drivers": 4.41013e-10,
+   "cim_unit": 6.7108864e-10
+  },
+  "total_energy_J": 1.5697182720342885e-11,
+  "total_area_m2": 1.1405666639999999e-08,
+  "cycles": 1.0,
+  "cycle_s": 1e-07
+ },
+ {
+  "ob": 2,
+  "db": 8,
+  "cb": 3,
+  "rows": 128,
+  "cols": 128,
+  "energy_J": {
+   "adc": 1.5414067199999999e-12,
+   "row_drivers": 1.1245977599999998e-10,
+   "column_drivers": 3.42884352e-22,
+   "cim_unit": 1.05381888e-10
+  },
+  "area_m2": {
+   "adc": 9.789549999999999e-09,
+   "row_drivers": 5.040149999999999e-10,
+   "column_drivers": 4.41013e-10,
+   "cim_unit": 6.7108864e-10
+  },
+  "total_energy_J": 2.1938307072034287e-10,
+  "total_area_m2": 1.1405666639999999e-08,
+  "cycles": 1.0,
+  "cycle_s": 1e-07
+ },
+ {
+  "ob": 3,
+  "db": 1,
+  "cb": 3,
+  "rows": 128,
+  "cols": 128,
+  "energy_J": {
+   "adc": 3.538944e-12,
+   "row_drivers": 1.916928e-12,
+   "column_drivers": 3.4209791999999996e-22,
+   "cim_unit": 3.907584e-13
+  },
+  "area_m2": {
+   "adc": 2.31672e-08,
+   "row_drivers": 5.040149999999999e-10,
+   "column_drivers": 4.41013e-10,
+   "cim_unit": 6.7108864e-10
+  },
+  "total_energy_J": 5.8466304003420985e-12,
+  "total_area_m2": 2.4783316640000002e-08,
+  "cycles": 1.0,
+  "cycle_s": 1e-07
+ },
+ {
+  "ob": 3,
+  "db": 2,
+  "cb": 3,
+  "rows": 128,
+  "cols": 128,
+  "energy_J": {
+   "adc": 3.538944e-12,
+   "row_drivers": 2.73678336e-12,
+   "column_drivers": 3.4209791999999996e-22,
+   "cim_unit": 1.1737497599999999e-12
+  },
+  "area_m2": {
+   "adc": 2.31672e-08,
+   "row_drivers": 5.040149999999999e-10,
+   "column_drivers": 4.41013e-10,
+   "cim_unit": 6.7108864e-10
+  },
+  "total_energy_J": 7.449477120342098e-12,
+  "total_area_m2": 2.4783316640000002e-08,
+  "cycles": 1.0,
+  "cycle_s": 1e-07
+ },
+ {
+  "ob": 3,
+  "db": 4,
+  "cb": 3,
+  "rows": 128,
+  "cols": 128,
+  "energy_J": {
+   "adc": 3.53304576e-12,
+   "row_drivers": 8.0216064e-12,
+   "column_drivers": 3.4268774400000003e-22,
+   "cim_unit": 6.193152e-12
+  },
+  "area_m2": {
+   "adc": 2.31672e-08,
+   "row_drivers": 5.040149999999999e-10,
+   "column_drivers": 4.41013e-10,
+   "cim_unit": 6.7108864e-10
+  },
+  "total_energy_J": 1.7747804160342686e-11,
+  "total_area_m2": 2.4783316640000002e-08,
+  "cycles": 1.0,
+  "cycle_s": 1e-07
+ },
+ {
+  "ob": 3,
+  "db": 8,
+  "cb": 3,
+  "rows": 128,
+  "cols": 128,
+  "energy_J": {
+   "adc": 3.538944e-12,
+   "row_drivers": 1.1242045439999999e-10,
+   "column_drivers": 3.43277568e-22,
+   "cim_unit": 1.0522460159999999e-10
+  },
+  "area_m2": {
+   "adc": 2.31672e-08,
+   "row_drivers": 5.040149999999999e-10,
+   "column_drivers": 4.41013e-10,
+   "cim_unit": 6.7108864e-10
+  },
+  "total_energy_J": 2.2118400000034327e-10,
+  "total_area_m2": 2.4783316640000002e-08,
+  "cycles": 1.0,
+  "cycle_s": 1e-07
+ },
+ {
+  "ob": 4,
+  "db": 1,
+  "cb": 3,
+  "rows": 128,
+  "cols": 128,
+  "energy_J": {
+   "adc": 1.18161408e-10,
+   "row_drivers": 1.91299584e-12,
+   "column_drivers": 3.4209792e-22,
+   "cim_unit": 3.9124992e-13
+  },
+  "area_m2": {
+   "adc": 5.03158e-08,
+   "row_drivers": 5.040149999999999e-10,
+   "column_drivers": 4.41013e-10,
+   "cim_unit": 6.7108864e-10
+  },
+  "total_energy_J": 1.2046565376034208e-10,
+  "total_area_m2": 5.1931916639999994e-08,
+  "cycles": 1.0,
+  "cycle_s": 1e-07
+ },
+ {
+  "ob": 4,
+  "db": 2,
+  "cb": 3,
+  "rows": 128,
+  "cols": 128,
+  "energy_J": {
+   "adc": 1.18358016e-10,
+   "row_drivers": 2.73678336e-12,
+   "column_drivers": 3.42884352e-22,
+   "cim_unit": 1.17178368e-12
+  },
+  "area_m2": {
+   "adc": 5.03158e-08,
+   "row_drivers": 5.040149999999999e-10,
+   "column_drivers": 4.41013e-10,
+   "cim_unit": 6.7108864e-10
+  },
+  "total_energy_J": 1.222665830403429e-10,
+  "total_area_m2": 5.1931916639999994e-08,
+  "cycles": 1.0,
+  "cycle_s": 1e-07
+ },
+ {
+  "ob": 4,
+  "db": 4,
+  "cb": 3,
+  "rows": 128,
+  "cols": 128,
+  "energy_J": {
+   "adc": 1.1796479999999998e-10,
+   "row_drivers": 8.0216064e-12,
+   "column_drivers": 3.42884352e-22,
+   "cim_unit": 6.1656268799999995e-12
+  },
+  "area_m2": {
+   "adc": 5.03158e-08,
+   "row_drivers": 5.040149999999999e-10,
+   "column_drivers": 4.41013e-10,
+   "cim_unit": 6.7108864e-10
+  },
+  "total_energy_J": 1.3215203328034287e-10,
+  "total_area_m2": 5.1931916639999994e-08,
+  "cycles": 1.0,
+  "cycle_s": 1e-07
+ },
+ {
+  "ob": 4,
+  "db": 8,
+  "cb": 3,
+  "rows": 128,
+  "cols": 128,
+  "energy_J": {
+   "adc": 1.182793728e-10,
+   "row_drivers": 1.123024896e-10,
+   "column_drivers": 3.42884352e-22,
+   "cim_unit": 1.0522460159999999e-10
+  },
+  "area_m2": {
+   "adc": 5.03158e-08,
+   "row_drivers": 5.040149999999999e-10,
+   "column_drivers": 4.41013e-10,
+   "cim_unit": 6.7108864e-10
+  },
+  "total_energy_J": 3.358064640003429e-10,
+  "total_area_m2": 5.1931916639999994e-08,
+  "cycles": 1.0,
+  "cycle_s": 1e-07
+ },
+ {
+  "ob": 5,
+  "db": 1,
+  "cb": 3,
+  "rows": 128,
+  "cols": 128,
+  "energy_J": {
+   "adc": 1.1993088e-10,
+   "row_drivers": 1.9120128e-12,
+   "column_drivers": 3.4160639999999997e-22,
+   "cim_unit": 3.907584e-13
+  },
+  "area_m2": {
+   "adc": 5.05185e-08,
+   "row_drivers": 5.040149999999999e-10,
+   "column_drivers": 4.41013e-10,
+   "cim_unit": 6.7108864e-10
+  },
+  "total_energy_J": 1.2223365120034161e-10,
+  "total_area_m2": 5.213461663999999e-08,
+  "cycles": 1.0,
+  "cycle_s": 1e-07
+ },
+ {
+  "ob": 5,
+  "db": 2,
+  "cb": 3,
+  "rows": 128,
+  "cols": 128,
+  "energy_J": {
+   "adc": 1.1993088e-10,
+   "row_drivers": 2.7377664e-12,
+   "column_drivers": 3.4258944e-22,
+   "cim_unit": 1.1747328e-12
+  },
+  "area_m2": {
+   "adc": 5.05185e-08,
+   "row_drivers": 5.040149999999999e-10,
+   "column_drivers": 4.41013e-10,
+   "cim_unit": 6.7108864e-10
+  },
+  "total_energy_J": 1.238433792003426e-10,
+  "total_area_m2": 5.213461663999999e-08,
+  "cycles": 1.0,
+  "cycle_s": 1e-07
+ },
+ {
+  "ob": 5,
+  "db": 4,
+  "cb": 3,
+  "rows": 128,
+  "cols": 128,
+  "energy_J": {
+   "adc": 1.1993088e-10,
+   "row_drivers": 8.0019456e-12,
+   "column_drivers": 3.4308095999999994e-22,
+   "cim_unit": 6.1636608000000005e-12
+  },
+  "area_m2": {
+   "adc": 5.05185e-08,
+   "row_drivers": 5.040149999999999e-10,
+   "column_drivers": 4.41013e-10,
+   "cim_unit": 6.7108864e-10
+  },
+  "total_energy_J": 1.340964864003431e-10,
+  "total_area_m2": 5.213461663999999e-08,
+  "cycles": 1.0,
+  "cycle_s": 1e-07
+ },
+ {
+  "ob": 5,
+  "db": 8,
+  "cb": 3,
+  "rows": 128,
+  "cols": 128,
+  "energy_J": {
+   "adc": 1.1993088e-10,
+   "row_drivers": 1.1245977599999999e-10,
+   "column_drivers": 3.4209792e-22,
+   "cim_unit": 1.0518528e-10
+  },
+  "area_m2": {
+   "adc": 5.05185e-08,
+   "row_drivers": 5.040149999999999e-10,
+   "column_drivers": 4.41013e-10,
+   "cim_unit": 6.7108864e-10
+  },
+  "total_energy_J": 3.375759360003421e-10,
+  "total_area_m2": 5.213461663999999e-08,
+  "cycles": 1.0,
+  "cycle_s": 1e-07
+ },
+ {
+  "ob": 6,
+  "db": 1,
+  "cb": 3,
+  "rows": 128,
+  "cols": 128,
+  "energy_J": {
+   "adc": 1.36249344e-10,
+   "row_drivers": 1.9139788800000003e-12,
+   "column_drivers": 3.4209791999999996e-22,
+   "cim_unit": 3.9223296e-13
+  },
+  "area_m2": {
+   "adc": 5.2505e-08,
+   "row_drivers": 5.040149999999999e-10,
+   "column_drivers": 4.41013e-10,
+   "cim_unit": 6.7108864e-10
+  },
+  "total_energy_J": 1.385555558403421e-10,
+  "total_area_m2": 5.412111663999999e-08,
+  "cycles": 1.0,
+  "cycle_s": 1e-07
+ },
+ {
+  "ob": 6,
+  "db": 2,
+  "cb": 3,
+  "rows": 128,
+  "cols": 128,
+  "energy_J": {
+   "adc": 1.36249344e-10,
+   "row_drivers": 2.73678336e-12,
+   "column_drivers": 3.4268774400000003e-22,
+   "cim_unit": 1.1737497599999999e-12
+  },
+  "area_m2": {
+   "adc": 5.2505e-08,
+   "row_drivers": 5.040149999999999e-10,
+   "column_drivers": 4.41013e-10,
+   "cim_unit": 6.7108864e-10
+  },
+  "total_energy_J": 1.401598771203427e-10,
+  "total_area_m2": 5.412111663999999e-08,
+  "cycles": 1.0,
+  "cycle_s": 1e-07
+ },
+ {
+  "ob": 6,
+  "db": 4,
+  "cb": 3,
+  "rows": 128,
+  "cols": 128,
+  "energy_J": {
+   "adc": 1.36839168e-10,
+   "row_drivers": 7.99801344e-12,
+   "column_drivers": 3.43277568e-22,
+   "cim_unit": 6.16955904e-12
+  },
+  "area_m2": {
+   "adc": 5.2505e-08,
+   "row_drivers": 5.040149999999999e-10,
+   "column_drivers": 4.41013e-10,
+   "cim_unit": 6.7108864e-10
+  },
+  "total_energy_J": 1.5100674048034327e-10,
+  "total_area_m2": 5.412111663999999e-08,
+  "cycles": 1.0,
+  "cycle_s": 1e-07
+ },
+ {
+  "ob": 6,
+  "db": 8,
+  "cb": 3,
+  "rows": 128,
+  "cols": 128,
+  "energy_J": {
+   "adc": 1.363673088e-10,
+   "row_drivers": 1.123024896e-10,
+   "column_drivers": 3.4209791999999996e-22,
+   "cim_unit": 1.0522460159999999e-10
+  },
+  "area_m2": {
+   "adc": 5.2505e-08,
+   "row_drivers": 5.040149999999999e-10,
+   "column_drivers": 4.41013e-10,
+   "cim_unit": 6.7108864e-10
+  },
+  "total_energy_J": 3.538944000003421e-10,
+  "total_area_m2": 5.412111663999999e-08,
+  "cycles": 1.0,
+  "cycle_s": 1e-07
+ },
+ {
+  "ob": 7,
+  "db": 1,
+  "cb": 3,
+  "rows": 128,
+  "cols": 128,
+  "energy_J": {
+   "adc": 1.67903232e-10,
+   "row_drivers": 1.91299584e-12,
+   "column_drivers": 3.42687744e-22,
+   "cim_unit": 3.9223296e-13
+  },
+  "area_m2": {
+   "adc": 5.58861e-08,
+   "row_drivers": 5.040149999999999e-10,
+   "column_drivers": 4.41013e-10,
+   "cim_unit": 6.7108864e-10
+  },
+  "total_energy_J": 1.7020846080034268e-10,
+  "total_area_m2": 5.750221663999999e-08,
+  "cycles": 1.0,
+  "cycle_s": 1e-07
+ },
+ {
+  "ob": 7,
+  "db": 2,
+  "cb": 3,
+  "rows": 128,
+  "cols": 128,
+  "energy_J": {
+   "adc": 1.67903232e-10,
+   "row_drivers": 2.7387494400000002e-12,
+   "column_drivers": 3.42687744e-22,
+   "cim_unit": 1.1698175999999998e-12
+  },
+  "area_m2": {
+   "adc": 5.58861e-08,
+   "row_drivers": 5.040149999999999e-10,
+   "column_drivers": 4.41013e-10,
+   "cim_unit": 6.7108864e-10
+  },
+  "total_energy_J": 1.7181179904034267e-10,
+  "total_area_m2": 5.750221663999999e-08,
+  "cycles": 1.0,
+  "cycle_s": 1e-07
+ },
+ {
+  "ob": 7,
+  "db": 4,
+  "cb": 3,
+  "rows": 128,
+  "cols": 128,
+  "energy_J": {
+   "adc": 1.67903232e-10,
+   "row_drivers": 7.99604736e-12,
+   "column_drivers": 3.42687744e-22,
+   "cim_unit": 6.1656268799999995e-12
+  },
+  "area_m2": {
+   "adc": 5.58861e-08,
+   "row_drivers": 5.040149999999999e-10,
+   "column_drivers": 4.41013e-10,
+   "cim_unit": 6.7108864e-10
+  },
+  "total_energy_J": 1.8206490624034267e-10,
+  "total_area_m2": 5.750221663999999e-08,
+  "cycles": 1.0,
+  "cycle_s": 1e-07
+ },
+ {
+  "ob": 7,
+  "db": 8,
+  "cb": 3,
+  "rows": 128,
+  "cols": 128,
+  "energy_J": {
+   "adc": 1.67903232e-10,
+   "row_drivers": 1.123024896e-10,
+   "column_drivers": 3.4406399999999997e-22,
+   "cim_unit": 1.0514595839999999e-10
+  },
+  "area_m2": {
+   "adc": 5.58861e-08,
+   "row_drivers": 5.040149999999999e-10,
+   "column_drivers": 4.41013e-10,
+   "cim_unit": 6.7108864e-10
+  },
+  "total_energy_J": 3.8535168000034406e-10,
+  "total_area_m2": 5.750221663999999e-08,
+  "cycles": 1.0,
+  "cycle_s": 1e-07
+ },
+ {
+  "ob": 8,
+  "db": 1,
+  "cb": 3,
+  "rows": 128,
+  "cols": 128,
+  "energy_J": {
+   "adc": 2.1941452800000002e-10,
+   "row_drivers": 1.9149619200000002e-12,
+   "column_drivers": 3.42884352e-22,
+   "cim_unit": 3.9085670400000005e-13
+  },
+  "area_m2": {
+   "adc": 6.05319e-08,
+   "row_drivers": 5.040149999999999e-10,
+   "column_drivers": 4.41013e-10,
+   "cim_unit": 6.7108864e-10
+  },
+  "total_energy_J": 2.2172034662434291e-10,
+  "total_area_m2": 6.214801664e-08,
+  "cycles": 1.0,
+  "cycle_s": 1e-07
+ },
+ {
+  "ob": 8,
+  "db": 2,
+  "cb": 3,
+  "rows": 128,
+  "cols": 128,
+  "energy_J": {
+   "adc": 2.1941452800000002e-10,
+   "row_drivers": 2.73678336e-12,
+   "column_drivers": 3.42884352e-22,
+   "cim_unit": 1.17178368e-12
+  },
+  "area_m2": {
+   "adc": 6.05319e-08,
+   "row_drivers": 5.040149999999999e-10,
+   "column_drivers": 4.41013e-10,
+   "cim_unit": 6.7108864e-10
+  },
+  "total_energy_J": 2.233230950403429e-10,
+  "total_area_m2": 6.214801664e-08,
+  "cycles": 1.0,
+  "cycle_s": 1e-07
+ },
+ {
+  "ob": 8,
+  "db": 4,
+  "cb": 3,
+  "rows": 128,
+  "cols": 128,
+  "energy_J": {
+   "adc": 2.18628096e-10,
+   "row_drivers": 8.00587776e-12,
+   "column_drivers": 3.42884352e-22,
+   "cim_unit": 6.1656268799999995e-12
+  },
+  "area_m2": {
+   "adc": 6.05319e-08,
+   "row_drivers": 5.040149999999999e-10,
+   "column_drivers": 4.41013e-10,
+   "cim_unit": 6.7108864e-10
+  },
+  "total_energy_J": 2.3279960064034289e-10,
+  "total_area_m2": 6.214801664e-08,
+  "cycles": 1.0,
+  "cycle_s": 1e-07
+ },
+ {
+  "ob": 8,
+  "db": 8,
+  "cb": 3,
+  "rows": 128,
+  "cols": 128,
+  "energy_J": {
+   "adc": 2.192572416e-10,
+   "row_drivers": 1.123024896e-10,
+   "column_drivers": 3.42884352e-22,
+   "cim_unit": 1.0506731519999999e-10
+  },
+  "area_m2": {
+   "adc": 6.05319e-08,
+   "row_drivers": 5.040149999999999e-10,
+   "column_drivers": 4.41013e-10,
+   "cim_unit": 6.7108864e-10
+  },
+  "total_energy_J": 4.366270464003429e-10,
+  "total_area_m2": 6.214801664e-08,
+  "cycles": 1.0,
+  "cycle_s": 1e-07
+ },
+ {
+  "ob": 4,
+  "db": 2,
+  "cb": 3,
+  "rows": 128,
+  "cols": 128,
+  "energy_J": {
+   "adc": 1.18358016e-10,
+   "row_drivers": 2.73678336e-12,
+   "column_drivers": 3.42884352e-22,
+   "cim_unit": 1.17178368e-12
+  },
+  "area_m2": {
+   "adc": 5.03158e-08,
+   "row_drivers": 5.040149999999999e-10,
+   "column_drivers": 4.41013e-10,
+   "cim_unit": 6.7108864e-10
+  },
+  "total_energy_J": 1.222665830403429e-10,
+  "total_area_m2": 5.1931916639999994e-08,
+  "cycles": 1.0,
+  "cycle_s": 1e-07
+ },
+ {
+  "ob": 4,
+  "db": 2,
+  "cb": 3,
+  "rows": 128,
+  "cols": 64,
+  "energy_J": {
+   "adc": 5.9179008e-11,
+   "row_drivers": 2.7328512e-12,
+   "column_drivers": 3.4209792e-22,
+   "cim_unit": 5.8589184e-13
+  },
+  "area_m2": {
+   "adc": 5.03158e-08,
+   "row_drivers": 5.040149999999999e-10,
+   "column_drivers": 4.41013e-10,
+   "cim_unit": 6.7108864e-10
+  },
+  "total_energy_J": 6.249775104034211e-11,
+  "total_area_m2": 5.1931916639999994e-08,
+  "cycles": 1.0,
+  "cycle_s": 1e-07
+ },
+ {
+  "ob": 4,
+  "db": 2,
+  "cb": 3,
+  "rows": 128,
+  "cols": 26,
+  "energy_J": {
+   "adc": 2.4041472e-11,
+   "row_drivers": 2.7396095999999996e-12,
+   "column_drivers": 3.4265088e-22,
+   "cim_unit": 2.3801856e-13
+  },
+  "area_m2": {
+   "adc": 5.03158e-08,
+   "row_drivers": 5.040149999999999e-10,
+   "column_drivers": 4.41013e-10,
+   "cim_unit": 6.7108864e-10
+  },
+  "total_energy_J": 2.701910016034265e-11,
+  "total_area_m2": 5.1931916639999994e-08,
+  "cycles": 1.0,
+  "cycle_s": 1e-07
+ },
+ {
+  "ob": 4,
+  "db": 2,
+  "cb": 3,
+  "rows": 128,
+  "cols": 10,
+  "energy_J": {
+   "adc": 9.246719999999999e-12,
+   "row_drivers": 2.737152e-12,
+   "column_drivers": 3.44064e-22,
+   "cim_unit": 9.154560000000001e-14
+  },
+  "area_m2": {
+   "adc": 5.03158e-08,
+   "row_drivers": 5.040149999999999e-10,
+   "column_drivers": 4.41013e-10,
+   "cim_unit": 6.7108864e-10
+  },
+  "total_energy_J": 1.2075417600344062e-11,
+  "total_area_m2": 5.1931916639999994e-08,
+  "cycles": 1.0,
+  "cycle_s": 1e-07
+ },
+ {
+  "ob": 4,
+  "db": 2,
+  "cb": 3,
+  "rows": 128,
+  "cols": 6,
+  "energy_J": {
+   "adc": 5.548032e-12,
+   "row_drivers": 2.7279359999999995e-12,
+   "column_drivers": 3.4283519999999997e-22,
+   "cim_unit": 5.492736e-14
+  },
+  "area_m2": {
+   "adc": 5.03158e-08,
+   "row_drivers": 5.040149999999999e-10,
+   "column_drivers": 4.41013e-10,
+   "cim_unit": 6.7108864e-10
+  },
+  "total_energy_J": 8.330895360342834e-12,
+  "total_area_m2": 5.1931916639999994e-08,
+  "cycles": 1.0,
+  "cycle_s": 1e-07
+ },
+ {
+  "ob": 4,
+  "db": 2,
+  "cb": 3,
+  "rows": 64,
+  "cols": 128,
+  "energy_J": {
+   "adc": 1.18161408e-10,
+   "row_drivers": 1.36839168e-12,
+   "column_drivers": 3.4209792e-22,
+   "cim_unit": 5.8589184e-13
+  },
+  "area_m2": {
+   "adc": 5.03158e-08,
+   "row_drivers": 5.040149999999999e-10,
+   "column_drivers": 4.41013e-10,
+   "cim_unit": 6.7108864e-10
+  },
+  "total_energy_J": 1.201156915203421e-10,
+  "total_area_m2": 5.1931916639999994e-08,
+  "cycles": 1.0,
+  "cycle_s": 1e-07
+ },
+ {
+  "ob": 4,
+  "db": 2,
+  "cb": 3,
+  "rows": 80,
+  "cols": 128,
+  "energy_J": {
+   "adc": 1.1821055999999999e-10,
+   "row_drivers": 1.7104896e-12,
+   "column_drivers": 3.4160639999999997e-22,
+   "cim_unit": 7.323648000000001e-13
+  },
+  "area_m2": {
+   "adc": 5.03158e-08,
+   "row_drivers": 5.040149999999999e-10,
+   "column_drivers": 4.41013e-10,
+   "cim_unit": 6.7108864e-10
+  },
+  "total_energy_J": 1.206534144003416e-10,
+  "total_area_m2": 5.1931916639999994e-08,
+  "cycles": 1.0,
+  "cycle_s": 1e-07
+ },
+ {
+  "ob": 4,
+  "db": 2,
+  "cb": 3,
+  "rows": 16,
+  "cols": 128,
+  "energy_J": {
+   "adc": 1.1845632000000002e-10,
+   "row_drivers": 3.4209792e-13,
+   "column_drivers": 3.4258944000000005e-22,
+   "cim_unit": 1.4647296e-13
+  },
+  "area_m2": {
+   "adc": 5.03158e-08,
+   "row_drivers": 5.040149999999999e-10,
+   "column_drivers": 4.41013e-10,
+   "cim_unit": 6.7108864e-10
+  },
+  "total_energy_J": 1.189448908803426e-10,
+  "total_area_m2": 5.1931916639999994e-08,
+  "cycles": 1.0,
+  "cycle_s": 1e-07
+ },
+ {
+  "ob": 4,
+  "db": 2,
+  "cb": 3,
+  "rows": 8,
+  "cols": 10,
+  "energy_J": {
+   "adc": 9.235199999999998e-12,
+   "row_drivers": 1.71072e-13,
+   "column_drivers": 3.4368000000000004e-22,
+   "cim_unit": 5.7216000000000005e-15
+  },
+  "area_m2": {
+   "adc": 5.03158e-08,
+   "row_drivers": 5.040149999999999e-10,
+   "column_drivers": 4.41013e-10,
+   "cim_unit": 6.7108864e-10
+  },
+  "total_energy_J": 9.411993600343678e-12,
+  "total_area_m2": 5.1931916639999994e-08,
+  "cycles": 1.0,
+  "cycle_s": 1e-07
+ },
+ {
+  "ob": 4,
+  "db": 2,
+  "cb": 1,
+  "rows": 128,
+  "cols": 128,
+  "energy_J": {
+   "adc": 1.18226944e-10,
+   "row_drivers": 2.7394047999999998e-12,
+   "column_drivers": 3.4340864e-22,
+   "cim_unit": 1.17178368e-12
+  },
+  "area_m2": {
+   "adc": 5.03158e-08,
+   "row_drivers": 5.040149999999999e-10,
+   "column_drivers": 4.41013e-10,
+   "cim_unit": 6.7108864e-10
+  },
+  "total_energy_J": 1.221381324803434e-10,
+  "total_area_m2": 5.1931916639999994e-08,
+  "cycles": 1.0,
+  "cycle_s": 1e-07
+ },
+ {
+  "ob": 4,
+  "db": 2,
+  "cb": 2,
+  "rows": 128,
+  "cols": 128,
+  "energy_J": {
+   "adc": 1.18226944e-10,
+   "row_drivers": 2.7262976e-12,
+   "column_drivers": 3.4340864e-22,
+   "cim_unit": 1.17178368e-12
+  },
+  "area_m2": {
+   "adc": 5.03158e-08,
+   "row_drivers": 5.040149999999999e-10,
+   "column_drivers": 4.41013e-10,
+   "cim_unit": 6.7108864e-10
+  },
+  "total_energy_J": 1.2212502528034341e-10,
+  "total_area_m2": 5.1931916639999994e-08,
+  "cycles": 1.0,
+  "cycle_s": 1e-07
+ },
+ {
+  "ob": 4,
+  "db": 2,
+  "cb": 3,
+  "rows": 128,
+  "cols": 128,
+  "energy_J": {
+   "adc": 1.18358016e-10,
+   "row_drivers": 2.73678336e-12,
+   "column_drivers": 3.42884352e-22,
+   "cim_unit": 1.17178368e-12
+  },
+  "area_m2": {
+   "adc": 5.03158e-08,
+   "row_drivers": 5.040149999999999e-10,
+   "column_drivers": 4.41013e-10,
+   "cim_unit": 6.7108864e-10
+  },
+  "total_energy_J": 1.222665830403429e-10,
+  "total_area_m2": 5.1931916639999994e-08,
+  "cycles": 1.0,
+  "cycle_s": 1e-07
+ }
+]

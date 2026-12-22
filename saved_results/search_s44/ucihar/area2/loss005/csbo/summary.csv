@@ -1,0 +1,2 @@
+dataset,area_limit_mm2,allowed_degradation,method,status,evaluations,search_runtime_s,D,ob,CB,db,QB,E_proxy_pJ,A_guarded_mm2,memory_bits,clean_accuracy,worst_noisy_accuracy,noisy_constraint_met,area_constraint_met,all_constraints_met
+ucihar,2,0.005,csbo,FEASIBLE_WINNER,50,161.26419881524149,1000,8,1,4,2,103.99848240000001,0.5482951464320001,1128000.0,nan,0.9408163265306122,False,True,False

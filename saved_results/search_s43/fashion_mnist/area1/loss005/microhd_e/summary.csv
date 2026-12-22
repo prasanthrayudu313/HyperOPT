@@ -1,0 +1,2 @@
+dataset,area_limit_mm2,allowed_degradation,method,status,evaluations,search_runtime_s,D,ob,CB,db,QB,E_proxy_pJ,A_guarded_mm2,memory_bits,clean_accuracy,worst_noisy_accuracy,noisy_constraint_met,area_constraint_met,all_constraints_met
+fashion_mnist,1,0.005,microhd_e,FEASIBLE_WINNER,11,147.0758917380008,1000,5,3,1,1,90.1495275,0.460082626432,814000.0,0.8341666666666666,0.8050833333333334,True,True,True

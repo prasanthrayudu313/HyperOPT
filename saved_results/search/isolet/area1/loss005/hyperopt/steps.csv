@@ -1,0 +1,2 @@
+iteration,mode,parameter,old_D,old_ob,old_CB,old_db,old_QB,old_energy_pJ,old_clean_accuracy,old_noisy_accuracy,new_D,new_ob,new_CB,new_db,new_QB,new_energy_pJ,new_clean_accuracy,new_noisy_accuracy,saving_pJ
+1,FEASIBLE_ENERGY,QB,1000,4,3,2,32,3446.2080128000007,nan,0.9270032051282053,1000,4,3,4,4,264.4726628000001,nan,0.9246794871794874,3181.735350000001

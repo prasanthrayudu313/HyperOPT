@@ -1,0 +1,19 @@
+{
+  "dataset": "isolet",
+  "area_limit_mm2": 1,
+  "D": 1000,
+  "ob": 4,
+  "CB": 3,
+  "db": 2,
+  "QB": 32,
+  "reference_clean_accuracy": 0.9326923076923077,
+  "reference_noisy_mean": 0.9270032051282053,
+  "reference_noisy_std": 0.003273509329457611,
+  "reference_noisy_worst": 0.9206730769230769,
+  "mc_trials_executed": 20,
+  "reference_proxy_energy_pJ": 3446.2080128000007,
+  "reference_proxy_area_mm2": 0.46182106643200005,
+  "split_seed": 42,
+  "train_samples": 4990,
+  "validation_samples": 1248
+}
